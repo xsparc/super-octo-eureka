@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "9ffa232d1fca61d0eaa669f03dbda3ea85d558a8",
+  "scanned_at": "2026-12-09",
+  "coverage": ["CPU and GPU notebook state", "GitHub issues, PRs and CI", "Tabular game learning", "Seeded randomness"],
+  "findings": [{
+    "finding": "Make learning persistent across fresh self-play games and isolate evaluation before attempting GPU acceleration.",
+    "source_event_date": "Textbook second edition 2018; Python documentation checked 2026-12-09",
+    "citations": ["https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf", "https://docs.python.org/3/library/random.html#notes-on-reproducibility"],
+    "confidence": "high",
+    "relevance": "The notebook resets value estimates during training and relies on a global environment.",
+    "direction_alignment": "Preserves the repository's tic-tac-toe reinforcement-learning purpose.",
+    "opportunity_or_risk": "A seeded CPU experiment makes learning measurable; random-opponent success does not prove optimality.",
+    "engineering_cost": "One dependency-free module, regression suite and CI matrix.",
+    "disposition": "adopt",
+    "roadmap_delta": "Restore reproducible learning before acceleration or visualization.",
+    "verification_needed": "Update-rule oracle, persistence regressions, read-only evaluation, fixed cohort and CLI failure tests."
+  }],
+  "overall_recommendation": "Deliver a tested headless learning baseline.",
+  "evidence_gaps": ["No GPU qualification", "No minimax-opponent evaluation", "No external user issues"]
+}

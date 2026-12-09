@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project": "super-octo-eureka",
+  "authority": "README.md",
+  "last_reviewed": "2026-12-09",
+  "review_due": "2027-01-09",
+  "work_item": "TTT-SELF-PLAY",
+  "approval_ref": "conversation:2026-12-09-complete-portfolio-sweep",
+  "requirement": "Retain learned values across fresh games and evaluate a seeded policy without modifying it.",
+  "implementation_refs": ["tictactoe.py"],
+  "verification_refs": ["tests/test_learning.py", "tests/test_cli.py", ".github/workflows/ci.yml"],
+  "design_refs": ["README.md", "docs/governance/self-play.md", "docs/governance/direction.json"]
+}
